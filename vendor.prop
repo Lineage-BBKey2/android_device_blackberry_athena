@@ -1,5 +1,7 @@
 # Audio
 debug.ftm.mixerpath=/vendor/etc/mixer_paths_bbf100.xml
+# Use the 48 kHz speakerphone calibration for 16 kHz PCM VoIP capture.
+ro.vendor.audio.voip.speaker_cal_48k=true
 
 # Bluetooth
 bluetooth.device.default_name=BlackBerry KEY2
